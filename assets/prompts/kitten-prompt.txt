@@ -1,0 +1,17 @@
+Ultra-cute fluffy tabby kitten with oversized sparkling eyes, wearing an oversized red snapback cap tilted sideways, chunky white futuristic sunglasses with reflective reflective lenses, a tiny black leather biker jacket over a soft cream shirt, a cute black neck scarf, miniature black lace-up boots, sitting confidently on a windowsill; soft highly detailed fur, warm natural sunlight, cinematic rim lighting, shallow depth of field, vibrant colors, high-end fashion photography, luxury streetwear aesthetic, ultra-realistic, 8K, hyper-detailed, photorealistic, DSLR quality.
+
+Negative prompt:
+low-res, deformed anatomy, extra limbs, text, watermark, blurred, oversaturated, low-detail, artifacts, mutated, ugly, poor proportions, hands, missing fingers.
+
+Suggested models & settings (examples):
+- Model: SDXL or Stable Diffusion 1.5/2.1 family / Midjourney prompt
+- Resolution: 1024x1536 (portrait) or 1024x1024; for higher detail, use 2048 steps or tiling; beware VRAM limits
+- Steps: 20-50 (SDXL: 20-30 often sufficient)
+- Guidance scale (CFG): 7.5-12
+- Sampler: Euler a / DPM++ for SD variants
+- Seed: random (or set for reproducibility)
+- Use face/eye enhancement and high-res fix where available
+
+Notes:
+- The prompt is optimized for photorealistic, fashion-photography style outputs. Adjust adjectives ("hyper-realistic", "toy-like", "cartoon") to change style.
+- To reduce watermark or text in images, include the negative prompt token "watermark, text" and consider inpainting/edits on generated images rather than upscaling.
